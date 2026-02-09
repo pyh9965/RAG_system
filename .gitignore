@@ -1,0 +1,64 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment variables (contains API keys)
+.env
+.env.local
+.env.*.local
+
+# ChromaDB data
+chroma_data/
+chromadb_new/
+data/chroma_db/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test/Debug files
+test_api*.py
+debug_*.py
+add_price_table.py
+reindex_*.py
+
+# Temp files
+*.tmp
+*.temp
+nul
+
+# Cache
+.cache/
+data/cache/
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# Distribution
+dist/
+build/
+*.egg-info/
